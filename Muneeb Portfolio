@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muneeb Ali | SEO Content Writer</title>
+  <meta name="description" content="Muneeb Ali – SEO Content Writer & eCommerce Specialist. I create high-ranking content that drives traffic and conversions." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Inter',sans-serif;background:#0f172a;color:#e2e8f0;line-height:1.6}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#020617;position:sticky;top:0}
+    header h1{font-size:20px}
+    nav a{margin-left:20px;color:#94a3b8;text-decoration:none}
+    nav a:hover{color:#38bdf8}
+    .hero{padding:80px 40px;text-align:center}
+    .hero h2{font-size:40px;margin-bottom:10px}
+    .hero p{color:#94a3b8;margin-bottom:20px}
+    .btn{padding:12px 24px;border-radius:8px;background:#38bdf8;color:#020617;text-decoration:none;font-weight:600;margin:5px;display:inline-block}
+    section{padding:60px 40px;max-width:1000px;margin:auto}
+    h3{color:#38bdf8;margin-bottom:20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .card{background:#020617;padding:20px;border-radius:16px;transition:0.3s}
+    .card:hover{transform:translateY(-5px)}
+    footer{text-align:center;padding:30px;background:#020617;color:#94a3b8}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Muneeb Ali</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>I Write Content That Ranks & Converts</h2>
+  <p>SEO Content Writer helping eCommerce brands grow with strategic, high-performing content.</p>
+  <a href="#contact" class="btn">Hire Me</a>
+  <a href="#projects" class="btn" style="background:#1e293b;color:#e2e8f0">View Work</a>
+</section>
+
+<section id="about">
+  <h3>About Me</h3>
+  <div class="card">
+    <p>I’m Muneeb Ali, an SEO content writer focused on eCommerce and niche markets. I create content that not only ranks on Google but also converts visitors into buyers.</p>
+  </div>
+</section>
+
+<section id="services">
+  <h3>Services</h3>
+  <div class="grid">
+    <div class="card">SEO Blog Writing</div>
+    <div class="card">Category Page Content</div>
+    <div class="card">Product Descriptions</div>
+    <div class="card">Keyword Research</div>
+    <div class="card">On-Page SEO</div>
+    <div class="card">Content Strategy</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h3>Projects</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>Fashion Store SEO</h4>
+      <p>Created category content for streetwear brand targeting global keywords.</p>
+    </div>
+    <div class="card">
+      <h4>Labubu Niche SEO</h4>
+      <p>Localized content for Mexico market with strong keyword targeting.</p>
+    </div>
+    <div class="card">
+      <h4>Product Page Optimization</h4>
+      <p>Improved conversion rates with structured SEO content.</p>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h3>Client Testimonials</h3>
+  <div class="grid">
+    <div class="card">
+      <p>"Muneeb helped our store rank faster and improve sales. Highly recommended!"</p>
+    </div>
+    <div class="card">
+      <p>"Professional SEO content that actually converts."</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h3>Contact Me</h3>
+  <div class="card">
+    <p>Email: your mubhatti19022006@gmail.com</p>
+    <p>WhatsApp: +923337082795</p>
+
+    <form action="https://formspree.io/f/your-form-id" method="POST" style="margin-top:20px;display:flex;flex-direction:column;gap:10px;">
+      <input type="text" name="name" placeholder="Your Name" required style="padding:12px;border-radius:8px;border:none;">
+      <input type="email" name="email" placeholder="Your Email" required style="padding:12px;border-radius:8px;border:none;">
+      <textarea name="message" placeholder="Your Message" rows="4" required style="padding:12px;border-radius:8px;border:none;"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <p style="margin-top:10px;color:#94a3b8;font-size:12px;">* This form is powered by Formspree. Replace <strong>your-form-id</strong> with your actual Formspree ID.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Muneeb Ali – SEO Content Writer</p>
+</footer>
+
+<script>
+  lucide.createIcons();
+</script>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/9233382795" target="_blank" style="position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px 18px;border-radius:50%;font-size:20px;box-shadow:0 4px 10px rgba(0,0,0,0.3);text-decoration:none;z-index:1000;">
+    💬
+  </a>
+
+</body>
+</html>
